@@ -1,0 +1,31 @@
+[package]
+name = "license"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = [
+    "default_fonts",
+    "glow",
+] }
+egui = "0.29"
+rsa = { version = "0.9", features = ["sha1"] }
+sha1 = "0.10"
+x509-cert = "0.2"
+base64 = "0.22"
+rand = "0.8"
+chrono = "0.4"
+zip = "2"
+arboard = "3"
+pkcs1 = "0.7"
+spki = "0.7"
+der = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+pem = "3"
+num-bigint = "0.4"
+rfd = "0.15"
+
+[profile.release]
+opt-level = 2
+lto = true
